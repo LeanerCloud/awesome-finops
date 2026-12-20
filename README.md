@@ -121,6 +121,7 @@
 - [Stacklet](https://stacklet.io/) - Enterprise version of Cloud Custodian. Tags: cost_visibility, automated_optimization, multi_cloud
 - [Unusd](https://unusd.cloud/) - Detects unused cloud resources. Tags: cost_visibility, AWS
 - [Usage.ai](https://usage.ai) - Automates RI purchasing. Tags: automated_optimization, RIs
+- [Varcio Platform](https://varcio.com/platform) - Multi-cloud management and FinOps platform for AWS, Azure, Google Cloud, OCI, and Kubernetes, with AI token and GPU cost tracking. Tags: cost_visibility, multi_cloud, AWS, Azure, GCP, OCI, Kubernetes, AI
 - [Vantage](https://vantage.sh) - Multi-cloud cost visibility with automated RI purchasing. Tags: cost_visibility, automated_optimization, RIs, multi_cloud
 - [Xosphere](https://xosphere.io) - Commercial version of AutoSpotting Community Edition with some enhancements. Tags: automated_optimization, AWS, ASG, Kubernetes, EKS
 - [Zesty](https://zesty.io) - Automates RI purchasing and EBS optimization. Tags: automated_optimization, AWS, RIs, EBS
