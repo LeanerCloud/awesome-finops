@@ -108,6 +108,7 @@
 - [Finout](https://www.finout.io/) - FinOps all-in-one solution. Tags: Virtual Tagging, costs optimization, comprehensive cost governance suite, AWS, GCP, Azure, Kubernetes, AI/ML
 - [Hystax](https://hystax.com/) - FinOps and MLOps platform. Tags: cost_visibility, recommendations, ML, multi_cloud
 - [InfraCost](https://www.infracost.io/) - Commercial version of Infracost. Tags: cost_visibility, Terraform, multi_cloud
+- [LARUS Cloud IPv4 Cost Calculator](https://larus.net/cloud-ipv4-cost-calculator/) - Yearly public IPv4 bill on AWS, Azure, Google Cloud and OVHcloud, compared with leased addresses brought to the cloud
 - [KubeCost](https://kubecost.com) - Rightsizing recommendations for Kubernetes. Tags: cost_visibility, multi_cloud, Kubernetes, EKS, rightsizing
 - [MemVerge](https://memverge.com/) - Optimizes cost and performance for data-intensive workloads. Tags: automated_optimization, Spot, rightsizing
 - [nOps](https://nops.io) - Comprehensive AWS FinOps platform. Tags: automated_optimization, AWS, Spot, Kubernetes, EBS, RDS, RIs
