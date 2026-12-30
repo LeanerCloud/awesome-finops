@@ -84,6 +84,7 @@
 
 - [AutoSpotting Community Edition](https://github.com/LeanerCloud/AutoSpotting) - Converts ASGs to Spot with automated failover to on-demand and no configuration changes. Tags: automated_optimization, AWS, ASG, Kubernetes, EKS, ECS, Spot
 - [Cloud Custodian](https://cloudcustodian.io/) - Stateless rules engine for cloud policy definition and enforcement. Tags: cost_visibility, automated_optimization, multi_cloud
+- [Cloudwright](https://github.com/xmpuspus/cloudwright) - Estimates monthly cost by component and region from a YAML architecture. Tags: cost_visibility, multi_cloud
 - [ec2instances.info](https://github.com/vantage-sh/ec2instances.info) - Information about AWS infrastructure, like EC2 and RDS instance types. Tags: cost_visibility, AWS, EC2, RDS
 - [EBS Optimizer Community Edition](https://github.com/LeanerCloud/EBS-Optimizer) - Converts AWS EBS volumes to GP3 without configuration changes. Tags: automated_optimization, AWS, EBS
 - [InfraCost](https://github.com/infracost/infracost) - Displays cost of Terraform code changes. Tags: cost_visibility, Terraform
